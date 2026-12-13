@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">moneykeep</string>
+    <string name="accessibility_service_description">用于识别支付完成页面的金额与商户，实现支付后自动弹记账。仅在支付类应用页面活动时解析屏幕文本，本地完成，不存储不上传。</string>
+</resources>

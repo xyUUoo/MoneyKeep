@@ -1,0 +1,24 @@
+# 第三方 SDK 与构建产物
+/sdk/
+/app/build/
+/app/.dart_tool/
+/app/.idea/
+/app/windows/flutter/ephemeral/
+/backup/
+
+# 签名与本地环境配置（含口令，禁止入库）
+/app/android/key.properties
+/app/android/local.properties
+*.jks
+*.keystore
+
+# 安装包与二进制依赖
+*.apk
+*.aab
+*.exe
+/server/ort_aar/
+
+# 日志与调试输出
+*.log
+/server/*.txt
+/app/*.txt
